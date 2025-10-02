@@ -1,32 +1,12 @@
 {
     "name": "@types/mkdirp",
-    "version": "1.0.2",
-    "description": "TypeScript definitions for mkdirp",
-    "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/mkdirp",
-    "license": "MIT",
-    "contributors": [
-        {
-            "name": "Bart van der Schoor",
-            "url": "https://github.com/Bartvds",
-            "githubUsername": "Bartvds"
-        },
-        {
-            "name": "mrmlnc",
-            "url": "https://github.com/mrmlnc",
-            "githubUsername": "mrmlnc"
-        }
-    ],
+    "version": "2.0.0",
+    "description": "Stub TypeScript definitions entry for mkdirp, which provides its own types definitions",
     "main": "",
-    "types": "index.d.ts",
-    "repository": {
-        "type": "git",
-        "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
-        "directory": "types/mkdirp"
-    },
     "scripts": {},
+    "license": "MIT",
     "dependencies": {
-        "@types/node": "*"
+        "mkdirp": "*"
     },
-    "typesPublisherContentHash": "7f5bc215635b5c62815f048547ad4801a2168aaf866704f2ab174588cc8c1715",
-    "typeScriptVersion": "3.6"
+    "deprecated": "This is a stub types definition. mkdirp provides its own type definitions, so you do not need this installed."
 }

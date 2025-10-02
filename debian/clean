@@ -1,1 +1,3 @@
 tap-snapshots/test/
+dist/
+node_modules/
