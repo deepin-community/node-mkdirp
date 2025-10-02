@@ -1,3 +1,29 @@
+node-mkdirp (2.1.6+~cs5.2.1-2) unstable; urgency=medium
+
+  * Team upload
+  * Fix debci
+
+ -- Bastien Roucariès <rouca@debian.org>  Fri, 16 Aug 2024 07:46:54 +0000
+
+node-mkdirp (2.1.6+~cs5.2.1-1) unstable; urgency=medium
+
+  * Team upload
+
+  [ Yadd ]
+  * Update lintian override info format in d/source/lintian-overrides
+    on line 4-6
+  * Declare compliance with policy 4.7.0
+  * Drop timeout from test (Closes: #1074612)
+
+  [ Bastien Roucariès ]
+  * Upload new version
+  * New upstream version
+  * Add mkdirp-then component.
+  * Add fs-mkdirp-stream
+  * Render mkdirp-then a stub.
+
+ -- Bastien Roucariès <rouca@debian.org>  Wed, 14 Aug 2024 12:59:58 +0000
+
 node-mkdirp (1.0.4+~1.0.2-4) unstable; urgency=medium
 
   [ Jérémy Lal ]

@@ -1,0 +1,3 @@
+rm -f node_modules/@types/mkdirp
+tsc -p tsconfig.json && tsc -p tsconfig-esm.json
+bash fixup.sh

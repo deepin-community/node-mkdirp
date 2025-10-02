@@ -6,9 +6,17 @@ Testsuite: autopkgtest-pkg-nodejs
 Priority: optional
 Build-Depends: debhelper-compat (= 13)
  , dh-sequence-nodejs
- , node-require-inject <!nocheck>
+ , dh-nodejs
  , node-tap (>= 15) <!nocheck>
-Standards-Version: 4.6.0
+ , node-types-tap <!nocheck>
+ , mocha <!nocheck>
+ , node-sinon <!nocheck>
+ , node-graceful-fs <!nocheck>
+ , node-rimraf <!nocheck>
+ , node-expect <!nocheck>
+ , ts-node
+ , node-typescript
+Standards-Version: 4.7.0
 Vcs-Browser: https://salsa.debian.org/js-team/node-mkdirp
 Vcs-Git: https://salsa.debian.org/js-team/node-mkdirp.git
 Homepage: https://github.com/isaacs/node-mkdirp

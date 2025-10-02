@@ -1,0 +1,19 @@
+From: =?utf-8?q?Bastien_Roucari=C3=A8s?= <rouca@debian.org>
+Date: Wed, 14 Aug 2024 14:57:50 +0000
+Subject: Patch to remove env for bin
+
+Forwarded: not-needed
+---
+ src/bin.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/bin.ts b/src/bin.ts
+index 5bf9205..f8baaad 100644
+--- a/src/bin.ts
++++ b/src/bin.ts
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env node
++#!/usr/bin/node
+ 
+ import { version } from '../package.json'
+ import { MkdirpOptions } from './opts-arg.js'

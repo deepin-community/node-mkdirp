@@ -1,1 +1,3 @@
-disable-tests-for-tap-12.diff
+0001-mkdir-then-is-a-thin-wrapper.patch
+0002-Patch-to-remove-env-for-bin.patch
+0003-Use-modern-mkdirp-for-fs-mkdirp-stream.patch
